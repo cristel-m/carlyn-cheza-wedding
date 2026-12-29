@@ -299,14 +299,25 @@
 
   .divider{display:block;width:min(240px,60%);margin:clamp(30px,5vw,48px) auto 0;opacity:.7;}
 </style>
+  <style>
+  .topnav a.live-link{background:var(--blue-deep);color:#fffdf7;}
+  .topnav a.live-link:hover,.topnav a.live-link:focus-visible{background:var(--blue-deep);filter:brightness(1.1);color:#fffdf7;}
+  .livebar{background:var(--blue-deep);color:#fffdf7;text-align:center;font-family:'Patrick Hand',cursive;font-size:clamp(13px,2vw,15px);letter-spacing:.04em;padding:10px 16px;line-height:1.45;}
+  .livebar a{color:#fffdf7;text-decoration:underline;text-underline-offset:2px;white-space:nowrap;}
+  .livebar .em{color:#f8f8cb;}
+  .livebar .soon{opacity:.92;}
+  .live-btn-pending{opacity:.5;pointer-events:none;box-shadow:none;cursor:default;}
+  </style>
 </head>
 <body>
+  <div class="livebar">Can&rsquo;t be there in person? The ceremony will be <span class="em">streamed live</span> &middot; Fri, Jan 8, 3:45 PM PT &middot; <span class="soon">Link to follow</span></div>
   <script>document.documentElement.className+=' js';</script>
 
   <!-- ======================= MENU BAR ======================= -->
   <nav class="topnav" aria-label="Page sections">
     <ul>
       <li><a href="#agenda">Agenda</a></li>
+      <li><a href="#live" class="live-link">Watch Live</a></li>
       <li><a href="#travel">Travel</a></li>
       <li><a href="#stay">Stay</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -443,8 +454,22 @@
     </div>
   </section>
 
+  <!-- ======================= LIVESTREAM ======================= -->
+  <section class="band tint" id="live">
+    <div class="wrap reveal" style="text-align:center;">
+      <h2 class="heading">Watch the ceremony live</h2>
+      <p class="lead" style="margin-left:auto;margin-right:auto;">Can&rsquo;t be there in person? We&rsquo;ll stream the ceremony so you can celebrate with us from home.</p>
+      <div class="callout">
+        <p style="font-family:'Patrick Hand',cursive;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-deep);font-size:15px;margin:0 0 4px;">Friday, January 8, 2027</p>
+        <p style="font-family:'Caveat',cursive;font-weight:700;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--ink);margin:0 0 12px;">3:45 PM Pacific</p>
+        <span class="rsvp-static live-btn-pending" role="link" aria-disabled="true" style="margin-top:14px;">Watch Live</span>
+        <p style="margin:12px 0 0;font-size:14px;color:var(--ink-soft);font-style:italic;">Link to follow &mdash; check back closer to the date.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ======================= TRAVEL ======================= -->
-  <section class="band tint" id="travel">
+  <section class="band" id="travel">
     <div class="wrap reveal">
       <h2 class="heading">Getting there</h2>
       <p class="lead">Our whole celebration is at Vista Villa Resorts in Vista, California, about a 40-minute drive north of San Diego International Airport (SAN). We&rsquo;d suggest flying into SAN and driving up. You can also fly into Carlsbad (McClellan-Palomar Airport, CLD), which is still San Diego County and even closer to the venue. The full address is 29314 Twin Oaks Valley Road, Vista, CA 92084. Car rental tips are on the way, and once your flights are booked, please send your travel itinerary to Cheza so we can help with arrivals.</p>
@@ -455,7 +480,7 @@
   </section>
 
   <!-- ======================= WHERE TO STAY ======================= -->
-  <section class="band" id="stay">
+  <section class="band tint" id="stay">
     <div class="wrap reveal">
       <h2 class="heading">Where to stay</h2>
       <p class="lead">Good news: your stay is taken care of. Every guest has a room at Vista Villa Resorts for both nights, and every meal across the three days is included. You&rsquo;re welcome to stay elsewhere if you&rsquo;d prefer, and we&rsquo;ve shared a few of our favorite San Diego spots further down.</p>
@@ -470,7 +495,7 @@
   </section>
 
   <!-- ======================= GOOD TO KNOW / FAQ ======================= -->
-  <section class="band tint" id="faq">
+  <section class="band" id="faq">
     <div class="wrap reveal">
       <h2 class="heading">Good to know</h2>
       <p class="lead">A few things to help you plan, especially if you&rsquo;re coming from out of town.</p>
@@ -510,7 +535,7 @@
   </section>
 
   <!-- ======================= EXPLORE ======================= -->
-  <section class="band" id="explore">
+  <section class="band tint" id="explore">
     <div class="wrap reveal">
       <h2 class="heading">Explore San Diego</h2>
       <p class="lead">Making a trip of it? Here are a few of our favorite spots around town.</p>
@@ -568,7 +593,7 @@
   </section>
 
   <!-- ======================= CONTACT ======================= -->
-  <section class="band tint" id="contact">
+  <section class="band" id="contact">
     <div class="wrap reveal">
       <h2 class="heading">Get in touch</h2>
       <p class="lead">Any questions about the celebration, travel, or anything at all? Just reach out to either of us.</p>
